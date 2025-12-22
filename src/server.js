@@ -2,7 +2,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 import express from "express";
-import connectDB from "./config/db.js";
+import {connectDB} from "./db/index.js";
 import { routes } from "./routes/index.js";
 import bodyParser from "body-parser";
 
