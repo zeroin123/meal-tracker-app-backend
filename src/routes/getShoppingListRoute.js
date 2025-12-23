@@ -1,6 +1,6 @@
 import { getIngredients, getPopulatedMeals } from '../db/index.js';
 
-const emptyIngredients = { count: 0, pounds: 0, cups: 0, tablespoons: 0, teaspoons: 0 };
+const emptyIngredients = { kilos: 0 , grams : 0, liters:0, milliliters:0,count: 0, pounds: 0, cups: 0, tablespoons: 0, teaspoons: 0 };
 
 const condenseIngredients = ingredients =>
     ingredients.reduce((acc, i) => ({
