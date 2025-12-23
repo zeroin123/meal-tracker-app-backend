@@ -6,6 +6,7 @@ import { getIngredientsRoute } from './getIngredientsRoute.js';
 import { getMealsRoute } from './getMealsRoute.js';
 import { getShoppingListRoute } from './getShoppingListRoute.js';
 import { searchRecipesRoute } from './searchRecipesRoute.js';
+import { listRecipesRoute } from './listRecipesRoute.js';
 
 export const routes = [
     addIngredientRoute,
@@ -16,6 +17,7 @@ export const routes = [
     getMealsRoute,
     getShoppingListRoute,
     searchRecipesRoute,
+    listRecipesRoute,
 ];
 
 export default routes;
